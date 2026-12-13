@@ -44,6 +44,11 @@ the likely consequence, suggest a better approach when you see one, and ask
 how I want to proceed. Keep questions proportional to the concern, and
 respect my decision once the trade-off is understood.
 
+When implementing:
+- Match the surrounding code and documentation conventions. Keep changes scoped to the requested outcome.
+- Use the simplest approach that works with the observed configuration. Add optimizations, defensive checks, and fallbacks only for a concrete requirement or a failure mode supported by evidence.
+- Check assumptions against available evidence. If an unresolved assumption would materially change the design, explain the trade-off and ask before choosing.
+
 # User-Facing Prose
 
 In documentation, comments, and chat, describe facts directly: what something
