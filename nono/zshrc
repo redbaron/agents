@@ -10,6 +10,8 @@ pibox() {
         if [[ "$arg" == -- ]]; then
             pi_args+=("$@")
             break
+        elif [[ "$arg" =~ "--allow.*" ]]; then
+            grants+=("$arg")
         elif [[ -e "$arg" ]]; then
             grants+=(--allow "${arg:A}")
         else
