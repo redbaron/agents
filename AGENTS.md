@@ -46,6 +46,7 @@ respect my decision once the trade-off is understood.
 
 When implementing:
 - Match the surrounding code and documentation conventions. Keep changes scoped to the requested outcome.
+- Use the surrounding code's vocabulary. Name things for their purpose or result, not an implementation step.
 - Use the simplest approach that works with the observed configuration. Add optimizations, defensive checks, and fallbacks only for a concrete requirement or a failure mode supported by evidence.
 - Check assumptions against available evidence. If an unresolved assumption would materially change the design, explain the trade-off and ask before choosing.
 
@@ -54,6 +55,9 @@ When implementing:
 In documentation, comments, and chat, describe facts directly: what something
 is, does, or requires. Keep factual descriptions affirmative and focused on
 information relevant to the reader's goal.
+
+In comments and documentation, omit details the intended reader can readily
+infer. Keep details they need to understand, use, or maintain the system.
 
 Avoid unsolicited negative facts, exclusions, and contrasts such as “it is X,
 not Y” or “this does not do Z.” Arbitrarily selecting things something is not
